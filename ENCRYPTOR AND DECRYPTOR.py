@@ -5,8 +5,15 @@ display=tk.Tk()
 display.configure(bg="#2E2E2E")
 display.geometry("350x200")
 display.title("LOGIN PAGE")
-dict_complete_user={"suhas":["suhas",16,"abcxyz@gmail.com","suhas","Suhas@123"]}
-dict_user={"suhas":"Suhas@123","amruth":"Amruth@123","yash":"Yash@123","supriya":"Supriya@123"}
+dict_complete_user = {
+    "test_user": ["Test User", 18, "test@example.com",
+                  "test_user", "Test@123"]
+}
+
+dict_user = {
+    "test_user": "Test@123",
+    "demo_user": "Demo@123"
+}
 
 
 def new_user():
