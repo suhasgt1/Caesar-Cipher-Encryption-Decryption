@@ -170,10 +170,7 @@ GUI-Login-Encryption-System/
 ## 👨‍💻 Author
 
 **Suhas G T**
-
-Computer Science and Engineering (Data Science)
-
-BMS College of Engineering
+Developer and Learner
 
 ---
 
