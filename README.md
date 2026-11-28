@@ -1,48 +1,45 @@
-# ENCRYPTION-AND-DECRYPTION
-# 🔐 GUI-Based Login & Text Encryption/Decryption System
+# 🔐 Caesar Cipher – Encryption & Decryption
 
-A Python-based desktop application developed using **Tkinter**, featuring user registration, login authentication, and text encryption and decryption using the Caesar Cipher algorithm.
+A Python-based GUI application built using **Tkinter**, combining user registration, login authentication, and text encryption and decryption using the Caesar Cipher algorithm.
 
-The project demonstrates how a basic user authentication system can be implemented **without SQL or any external database**, using Python dictionaries for storing and managing user information during program execution.
+The project demonstrates a simple authentication system implemented **without SQL or any external database**, using Python dictionaries for temporary in-memory data storage.
 
 ## 📌 Project Overview
 
-This application combines two primary functionalities:
+This application provides two main functionalities:
 
-1. **User Authentication:** Allows existing users to log in and new users to register through a graphical interface.
-2. **Text Encryption & Decryption:** Allows authenticated users to encrypt and decrypt text using a Caesar Cipher with a shift of 3 positions.
+- **User Authentication:** Users can register, create credentials, and log in through a graphical interface.
+- **Text Encryption & Decryption:** Authenticated users can encrypt and decrypt text using a Caesar Cipher with a shift of 3 positions.
 
-An interesting aspect of this project is that it implements user registration and credential verification without relying on SQL, MySQL, SQLite, or any database management system.
-
-Instead, Python dictionaries are used to store user credentials and registration details dynamically in memory.
+An interesting aspect of this project is its non-SQL approach to user management. Instead of using MySQL, SQLite, or another database management system, it uses Python dictionaries to store and manage user information.
 
 ## ✨ Features
 
-- **Login Authentication:** Verifies usernames and passwords against stored credentials.
-- **New User Registration:** Collects name, age, email ID, username, and password.
-- **Duplicate Username Validation:** Prevents registration with an already existing username.
-- **Input Validation:** Checks for essential details before registration.
-- **Password Masking:** Hides passwords while entering them.
-- **Text Encryption:** Encrypts text using a Caesar Cipher with a forward shift of 3.
-- **Text Decryption:** Reverses the encryption using a backward shift of 3.
-- **Graphical User Interface:** Interactive windows designed using Python Tkinter.
-- **Non-SQL Data Management:** Uses Python dictionaries instead of a relational database.
+- User login and credential verification.
+- New user registration with personal details.
+- Duplicate username detection.
+- Basic input validation.
+- Password masking during entry.
+- Caesar Cipher-based text encryption.
+- Text decryption using reverse character shifting.
+- Interactive GUI using Tkinter.
+- Dictionary-based user data management without SQL.
 
 ## 🛠️ Technologies Used
 
-| Technology | Application |
+| Technology | Purpose |
 |---|---|
 | Python 3 | Core programming language |
 | Tkinter | Graphical User Interface |
 | Messagebox | Alerts and notifications |
-| Dictionaries | User credential and registration storage |
-| Lists | Character mapping for encryption |
+| Dictionaries | User credential storage |
+| Lists | Character mapping |
 | Nested Loops | Character comparison and transformation |
-| Caesar Cipher | Basic text encryption and decryption |
+| Caesar Cipher | Encryption and decryption |
 
-## 🗄️ Data Management – Without SQL
+## 🗄️ Data Management – A Non-SQL Approach
 
-Unlike conventional login systems that use databases such as MySQL or SQLite, this project uses Python dictionaries to manage user information.
+Unlike conventional authentication systems that rely on databases, this project uses Python dictionaries for managing user information.
 
 Two dictionaries are maintained:
 
@@ -52,38 +49,43 @@ Stores usernames and their corresponding passwords.
 
 **2. `dict_complete_user`**
 
-Stores complete registration details, including name, age, email, username, and password.
+Stores complete user registration details, including:
+- Name
+- Age
+- Email ID
+- Username
+- Password
 
-### How does it work?
+### How it works
 
-- When a new user registers, their credentials are added to the dictionaries.
-- During login, the entered username is searched in the credential dictionary.
-- The corresponding password is checked for authentication.
-- The registered user's details are maintained in the second dictionary.
+1. When a new user registers, their information is added to the dictionaries.
+2. During login, the entered username is searched in `dict_user`.
+3. The corresponding password is verified.
+4. Upon successful authentication, the user gains access to the encryption and decryption interface.
 
-**Important:** This is an in-memory storage approach. The application does not require SQL, a database server, or an external storage system. However, registered information is temporary and is lost when the application terminates.
+**Note:** All information is stored in RAM during program execution. No SQL queries, database servers, or external databases are required. User registrations are not permanently saved and are lost when the application closes.
 
 ## 🔄 Working Principle
 
-### 1. User Login
-- The user enters their username and password.
-- The application searches the stored credentials.
-- Correct credentials grant access to the main menu.
-- Incorrect credentials generate an error notification.
+### 1. Login Authentication
 
-### 2. User Registration
-- New users select the registration option.
-- They provide their personal and login details.
-- The application checks for empty fields and duplicate usernames.
-- Valid information is stored in Python dictionaries.
+- Users enter their username and password.
+- The application checks the credentials against the stored dictionary.
+- Successful authentication grants access to the main menu.
+- Incorrect credentials generate error messages.
+
+### 2. New User Registration
+
+- Users enter their name, age, email, username, and password.
+- The application checks essential fields.
+- Duplicate usernames are rejected.
+- Valid registration details are stored in dictionaries.
 
 ### 3. Encryption – Caesar Cipher
 
 The Caesar Cipher is a substitution-based encryption technique in which each alphabet is shifted by a fixed number of positions.
 
 This project uses a shift value of **3**.
-
-Example:
 
 | Original Text | Encrypted Text |
 |---|---|
@@ -93,9 +95,7 @@ Example:
 
 ### 4. Decryption
 
-Decryption reverses the encryption process by shifting each alphabet backward by 3 positions.
-
-Example:
+Decryption reverses the encryption process by shifting each alphabet backwards by 3 positions.
 
 | Encrypted Text | Decrypted Text |
 |---|---|
@@ -106,30 +106,39 @@ Example:
 ## 🚀 Installation & Execution
 
 ### Prerequisites
+
 - Python 3.x
 - Tkinter (usually included with Python)
 
 ### Steps to Run
 
-1. Clone the repository:
+**1. Clone the repository**
 
-   ```bash
-   git clone https://github.com/your-username/your-repository.git
-   ```
+```bash
+git clone https://github.com/suhasgt1/Caesar-Cipher-Encryption-Decryption.git
+```
 
-2. Navigate to the project folder:
+**2. Navigate to the project directory**
 
-   ```bash
-   cd your-repository
-   ```
+```bash
+cd Caesar-Cipher-Encryption-Decryption
+```
 
-3. Execute the Python program:
+**3. Run Version 2 (recommended)**
 
-   ```bash
-   python main.py
-   ```
+```bash
+python "Enc&DecV2.py"
+```
 
-4. Use the preloaded demo credentials or register a new account.
+You can also run the first version:
+
+```bash
+python "Enc&DecV1.py"
+```
+
+**4. Start using the application**
+
+Use the preloaded demo credentials or register a new account.
 
 ## 🔑 Demo Credentials
 
@@ -138,41 +147,46 @@ Example:
 | test_user | Test@123 |
 | demo_user | Demo@123 |
 
-These are demonstration credentials and not real user accounts.
+These are sample demonstration credentials.
 
 ## 📂 Project Structure
 
 ```text
-GUI-Login-Encryption-System/
+Caesar-Cipher-Encryption-Decryption/
 │
-├── main.py
-└── README.md
+├── Enc&DecV1.py       # First version
+├── Enc&DecV2.py       # Updated version
+└── README.md          # Project documentation
 ```
 
 ## ⚠️ Limitations
 
 - No SQL or external database integration.
-- User information is stored only during the current program execution.
-- Data is lost when the application closes.
+- User information is stored temporarily in memory.
+- Registered data is lost when the application closes.
 - Passwords are stored as plain text in memory.
-- Caesar Cipher is a basic encryption technique and is not suitable for securing sensitive information.
-- The current character mapping has limited support for special characters and lowercase input.
+- Caesar Cipher is a basic encryption technique and is not suitable for protecting sensitive information.
+- Special characters and certain inputs are not fully supported.
 
 ## 🔮 Future Scope
 
-- Integrate MySQL or SQLite for permanent user data storage.
-- Implement password hashing and improved authentication security.
-- Expand encryption support to numbers and special characters.
-- Implement advanced encryption algorithms such as AES.
-- Improve the graphical interface and user experience.
-- Add user profile management and password reset functionality.
+- Integrate MySQL or SQLite for permanent data storage.
+- Implement password hashing for improved security.
+- Support numbers, lowercase letters, and special characters.
+- Explore advanced encryption algorithms such as AES.
+- Improve GUI design and user experience.
+- Introduce user profile management and password recovery.
 
 ## 👨‍💻 Author
 
 **Suhas G T**
 
-Developer and Learner
+*Developer and Learner*
+
+GitHub: [@suhasgt1](https://github.com/suhasgt1)
+
+**Project Repository:** [Caesar-Cipher-Encryption-Decryption](https://github.com/suhasgt1/Caesar-Cipher-Encryption-Decryption)
 
 ---
 
-*This project was developed to explore Python GUI development, user authentication, dictionary-based data management, nested loops, and fundamental cryptographic concepts without depending on an SQL database.*
+*Built to explore Python GUI development, user authentication, dictionary-based data management, nested loops, and fundamental cryptographic concepts without relying on an SQL database.*
