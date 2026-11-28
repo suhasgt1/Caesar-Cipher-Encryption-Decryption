@@ -170,6 +170,7 @@ GUI-Login-Encryption-System/
 ## 👨‍💻 Author
 
 **Suhas G T**
+
 Developer and Learner
 
 ---
